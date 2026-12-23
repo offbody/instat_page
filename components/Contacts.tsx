@@ -195,7 +195,7 @@ export const Contacts: React.FC = () => {
           {/* Legal Info */}
           <div className="flex flex-col gap-2 max-w-[800px]">
             <p className="font-['Inter_Tight'] font-medium text-[14px] md:text-[18px] lg:text-[22px] leading-relaxed md:leading-[27px] text-[#808080]">
-              © 2026 Общество с ограниченной ответственностью «РУИКС».<br />
+              © 2026 Аналитическая платформа "Инстат".<br />
               Все права защищены. Любое использование материалов возможно только с письменного разрешения правообладателя.
             </p>
           </div>
